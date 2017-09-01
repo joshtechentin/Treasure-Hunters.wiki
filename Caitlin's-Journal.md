@@ -1,1 +1,2 @@
-Caitlin's Work Log
+**8/31/17 (5 minutes):**
+Made Journal.
