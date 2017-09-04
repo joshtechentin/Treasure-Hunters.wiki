@@ -1,12 +1,12 @@
 # **Team Description**
 
 ## **Summary of Technical Strengths**
-**Josh Techentin:**
+**Josh Techentin:** Josh is a computer science major with a minor in mathematics. He has made several graphics projects using Python and Pygame before and is very knowledgeable in both of them. He has also worked extensively using Java, and has used JavaFX to help create a Euchre Application with wireless multiplayer with two other students. The summer of 2017, he interned at Blue Cross Blue Shield in the Operational Performance department, writing C# applications and SQL queries for use in other departments to help automate work. Josh also has experience working in C, C++, and Ruby.
 
 **Matthew Schuch:** Matthew is a computer science major, and has spent the last four summers working as an intern for Accurate Technologies, Inc., both as a Quality Assurance intern, where he wrote test code for their EMX device, as well as rewrote the code of the device to make the low-speed voltage boards calibrate, and one as a Software intern, doing work in embedded software adding micropython to their CAN device. While his experience lies more in embedded software, he has taken classes in artificial intelligence, computer graphics, and has programmed various games for classes before. Specifically, he is proficient in Java, C/C++, C#, but is also capable in Python and Ruby. 
 
 ## **Anticipation of Growth Areas**
-**Josh Techentin:** 
+**Josh Techentin:** I'm already very knowledgeable in Python and the Pygame library, but I don't have much experience working with TCP sockets in Python, so that is definitely an area I want to grow in. The other area would be in designing the random map generation algorithm. I have made/used randomized algorithms before, but this one is more intricate because the map needs to be random, but still explorable and to feel "natural". This sounds like a great challenge that I cannot wait to help tackle.
 
 **Matthew Schuch:** While I *know* Python, it’s definitely not my strong suit. This could very easily be a problem, as Python is a very popular programming language, so becoming proficient in it would be extremely helpful. In addition, while I am good with graphics, I’m less good with GUIs, so I feel like this project will help me learn the best way to program and create a user interface.
 
@@ -19,3 +19,6 @@
 ## **Anticipated Platform/Tooling**
 
 # **Relevant Ethical Principles**
+**1.01**
+
+**2.01**
