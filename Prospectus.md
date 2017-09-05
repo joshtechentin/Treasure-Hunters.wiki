@@ -23,6 +23,18 @@ Arcade-style games have more or less disappeared from the world of video games, 
 
 ## **Description of Intended Features/Backlog**
 
+**1.** Randomly generated map for each new play session for the player to interact with.
+
+**2.** Single player and multiplayer modes of gameplaye.
+
+**3.** Cross-computer play for multiplayer where both players attempt to score better than the other.
+
+**4.** Multiple tools and methods to interact with the environment in.
+
+**5.** A high-score board for single player.
+
+**6.** Intuitive UI for the user to see their tools, score, resources, etc.
+
 ## **Anticipated Platform/Tooling**
 
 # **Relevant Ethical Principles**
