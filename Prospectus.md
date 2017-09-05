@@ -32,3 +32,5 @@ Arcade-style games have more or less disappeared from the world of video games, 
 
 **3.02.** Ensure proper and achievable goals and objectives for any project on which they work or propose.
 
+**3.07.** Strive to fully understand the specifications for software on which they work.
+
