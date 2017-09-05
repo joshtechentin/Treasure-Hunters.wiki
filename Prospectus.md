@@ -5,10 +5,16 @@
 
 **Matthew Schuch:** Matthew is a computer science major, and has spent the last four summers working as an intern for Accurate Technologies, Inc., both as a Quality Assurance intern, where he wrote test code for their EMX device, as well as rewrote the code of the device to make the low-speed voltage boards calibrate, and one as a Software intern, doing work in embedded software adding micropython to their CAN device. While his experience lies more in embedded software, he has taken classes in artificial intelligence, computer graphics, and has programmed various games for classes before. Specifically, he is proficient in Java, C/C++, C#, but is also capable in Python and Ruby. 
 
+**Anthony Dowling:** Anthony is a Computer Science major and has been attending GVSU since late 2015. He has made many projects that are relevant to the topics of entertainment and gaming, including Java based projects like a fully featured Chess game, Blackjack, and even a sword throwing game that was based in JavaScript. He is proficient in Java and is comfortable programming in C, C++, Python, JavaScript and even knows some Ruby.
+
+
+
 ## **Anticipation of Growth Areas**
 **Josh Techentin:** I'm already very knowledgeable in Python and the Pygame library, but I don't have much experience working with TCP sockets in Python, so that is definitely an area I want to grow in. The other area would be in designing the random map generation algorithm. I have made/used randomized algorithms before, but this one is more intricate because the map needs to be random, but still explorable and to feel "natural". This sounds like a great challenge that I cannot wait to help tackle.
 
 **Matthew Schuch:** While I *know* Python, it’s definitely not my strong suit. This could very easily be a problem, as Python is a very popular programming language, so becoming proficient in it would be extremely helpful. In addition, while I am good with graphics, I’m less good with GUIs, so I feel like this project will help me learn the best way to program and create a user interface.
+
+**Anthony Dowling:** I would like to become completely proficient with the Python programming language, as well as learning how to do graphics and become more knowledgeable about what it takes to create a game from scratch. This project will hopefully give me great insight to what it takes to create something that people can truly enjoy, while helping me become a better and more complete programmer. 
 
 # **Project Description**
 
