@@ -13,6 +13,7 @@
 # **Project Description**
 
 ## **Background**
+Arcade-style games have more or less disappeared from the world of video games, with more intricate, complex games taking center stage. In particular, games that have wireless multiplayer tend to be very popular with gamers currently. We decided to implement wireless multiplayer into an arcade-like game to create something truly unique. This game should provide users with a nostalgic experience with modern-day features that tend to be expected in a multiplayer game.
 
 ## **Description of Intended Features/Backlog**
 
