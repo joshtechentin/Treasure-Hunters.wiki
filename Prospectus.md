@@ -37,6 +37,12 @@ Arcade-style games have more or less disappeared from the world of video games, 
 
 ## **Anticipated Platform/Tooling**
 
+**1.** The Python programming language version 3.1.1 will be used for the bulk of the program, specifically the building of classes, functions, and variables.
+
+**2.** The Pygame external library will be used to implement all of the graphics used in the program.
+
+**3.** The IDLE IDE will be used for coding in the Python language.
+
 # **Relevant Ethical Principles**
 **1.01.** Accept full responsibility for their own work.
 
