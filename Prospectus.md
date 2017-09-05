@@ -36,3 +36,4 @@ Arcade-style games have more or less disappeared from the world of video games, 
 
 **7.02.** Assist colleagues in professional development.
 
+**7.05.** Give a fair hearing to the opinions, concerns, or complaints of a colleague.
