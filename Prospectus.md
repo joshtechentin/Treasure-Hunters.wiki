@@ -29,3 +29,6 @@ Arcade-style games have more or less disappeared from the world of video games, 
 **1.01.** Accept full responsibility for their own work.
 
 **2.01.** Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education.
+
+**3.02.** Ensure proper and achievable goals and objectives for any project on which they work or propose.
+
