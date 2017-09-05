@@ -19,6 +19,6 @@
 ## **Anticipated Platform/Tooling**
 
 # **Relevant Ethical Principles**
-**1.01**
+**1.01.** Accept full responsibility for their own work.
 
-**2.01**
+**2.01.** Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education.
