@@ -34,3 +34,5 @@ Arcade-style games have more or less disappeared from the world of video games, 
 
 **3.07.** Strive to fully understand the specifications for software on which they work.
 
+**7.02.** Assist colleagues in professional development.
+
