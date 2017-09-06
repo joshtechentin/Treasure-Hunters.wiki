@@ -5,16 +5,18 @@
 
 **Matthew Schuch:** Matthew is a computer science major, and has spent the last four summers working as an intern for Accurate Technologies, Inc., both as a Quality Assurance intern, where he wrote test code for their EMX device, as well as rewrote the code of the device to make the low-speed voltage boards calibrate, and one as a Software intern, doing work in embedded software adding micropython to their CAN device. While his experience lies more in embedded software, he has taken classes in artificial intelligence, computer graphics, and has programmed various games for classes before. Specifically, he is proficient in Java, C/C++, C#, but is also capable in Python and Ruby. 
 
-**Anthony Dowling:** Anthony is a Computer Science major and has been attending GVSU since late 2015. He has made many projects that are relevant to the topics of entertainment and gaming, including Java based projects like a fully featured Chess game, Blackjack, and even a sword throwing game that was based in JavaScript. He is proficient in Java and is comfortable programming in C, C++, Python, JavaScript and even knows some Ruby.
+**Anthony Dowling:** Anthony is a computer science major and has been attending GVSU since late 2015. He has made many projects that are relevant to the topics of entertainment and gaming, including Java based projects like a fully featured Chess game, Blackjack, and even a sword throwing game that was based in JavaScript. He is proficient in Java and is comfortable programming in C, C++, Python, JavaScript and even knows some Ruby.
 
-
+**Caitlin Crowe:** Caitlin is a computer science major and mathematics minor with a background in engineering. She has made a wide variety of single player and multiplayer games that included features such as a computer AI, randomly generated playing field, real-time interaction between player and program, and more using Java and C. She also has some experience working with TCP connections. While she is proficient in Java and C, she also has experience in C++, Python, JavaScript, and Ruby. 
 
 ## **Anticipation of Growth Areas**
 **Josh Techentin:** I'm already very knowledgeable in Python and the Pygame library, but I don't have much experience working with TCP sockets in Python, so that is definitely an area I want to grow in. The other area would be in designing the random map generation algorithm. I have made/used randomized algorithms before, but this one is more intricate because the map needs to be random, but still explorable and to feel "natural". This sounds like a great challenge that I cannot wait to help tackle.
 
-**Matthew Schuch:** While I *know* Python, it’s definitely not my strong suit. This could very easily be a problem, as Python is a very popular programming language, so becoming proficient in it would be extremely helpful. In addition, while I am good with graphics, I’m less good with GUIs, so I feel like this project will help me learn the best way to program and create a user interface.
+**Matthew Schuch:** While I *know* Python, it’s definitely not my strong suit. This could very easily be a problem, as Python is a very popular programming language, so becoming proficient in it would be extremely helpful. In addition, while I am good with graphics, I’m not as good with GUIs, so I feel like this project will help me learn the best way to program and create a user interface.
 
 **Anthony Dowling:** I would like to become completely proficient with the Python programming language, as well as learning how to do graphics and become more knowledgeable about what it takes to create a game from scratch. This project will hopefully give me great insight to what it takes to create something that people can truly enjoy, while helping me become a better and more complete programmer. 
+
+**Caitlin Crowe:** I would like to become more knowledgeable on Python and to learn more about Pygame. I am especially looking forward to learning how to use TCP sockets in Python to create a wireless multiplayer game. I have experience with using extremely basic graphics in games, so I also intend to learn how to implement more complex graphics as we will be doing here. 
 
 # **Project Description**
 
@@ -25,7 +27,7 @@ Arcade-style games have more or less disappeared from the world of video games, 
 
 **1.** Randomly generated map for each new play session for the player to interact with.
 
-**2.** Single player and multiplayer modes of gameplaye.
+**2.** Single player and multiplayer modes of gameplay.
 
 **3.** Cross-computer play for multiplayer where both players attempt to score better than the other.
 
