@@ -8,3 +8,4 @@ Git bootcamp screenshot: https://imgur.com/DqSevh3
 
 9/8/2017 (1 hour) Finished git bootcamp
 
+9/11/2017 (1.5 hours) Helped teammates install Python and Pygame, and worked on a test server/client to transfer data in our program for the feasibility report.
