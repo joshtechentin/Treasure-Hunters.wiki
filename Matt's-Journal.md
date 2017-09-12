@@ -4,3 +4,6 @@ Met with the team and went over what we wanted to do and some of the features we
 
 # _**Bonus - Github Bootcamp** (2 hours)_
 https://imgur.com/gallery/LmvLS
+
+# _**Meeting 2 - Baby Program's First Words** (1 hour)_
+Installed Python and Pygame, and worked on a test server/client to transfer data in our program for the feasibility report. At the end, we had a program that allowed us to communicate between each other (providing we specified the IP address). For the feasibility report, we intend to get this to work using Pygame as an GUI. If possible, I'd personally like to have it working beyond the requirements of specifying an IP address.
