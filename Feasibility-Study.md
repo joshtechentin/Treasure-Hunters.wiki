@@ -18,3 +18,7 @@
 
 ![](https://github.com/joshtechentin/Treasure-Hunters/blob/master/helloworldpython.png)
 
+![](https://github.com/joshtechentin/Treasure-Hunters/blob/master/Matt's%20Hello%20World.png)
+
+![](https://github.com/joshtechentin/Treasure-Hunters/blob/master/josh%20hello%20world.png)
+
