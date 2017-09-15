@@ -12,4 +12,4 @@
 
 ## Organization of the Game
 
-##
+## Division of Labor
