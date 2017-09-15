@@ -13,3 +13,8 @@
 ## Organization of the Game
 
 ## Division of Labor
+
+![](https://github.com/joshtechentin/Treasure-Hunters/blob/master/HelloWorldAnthony.png)
+
+![](https://github.com/joshtechentin/Treasure-Hunters/blob/master/helloworldpython.png)
+
