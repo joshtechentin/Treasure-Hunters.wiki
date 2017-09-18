@@ -38,12 +38,12 @@ Standard Unit and System testing will work for the game application to make sure
 
 ## Deliverables and Milestones
 
-## Anthony's "Hello World"
+## Anthony's "Hello World" ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/Anthony%20Sprite.png)
 ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/HelloWorldAnthony.png)
-## Caitlin's "Hello World"
+## Caitlin's "Hello World" ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/Caitlin%20Sprite.png)
 ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/helloworldpython.png)
-## Matt's "Hello World"
+## Matt's "Hello World" ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/Matt%20Sprite.png)
 ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/Matt's%20Hello%20World.png)
-## Josh's "Hello World"
+## Josh's "Hello World" ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/Josh%20Sprite.png)
 ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/josh%20hello%20world.png)
 
