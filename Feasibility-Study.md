@@ -8,17 +8,18 @@
 
 ## Frameworks, Libraries and API's
 
-## Code Repo Organization
+## Code Repository Organization
+GitHub will be hosting our code repository. Our Master branch will contain up-to-date working code. A Feasibility branch contains 
 
 ## Organization of the Game
 
 ## Division of Labor
 
-![](https://github.com/joshtechentin/Treasure-Hunters/blob/master/HelloWorldAnthony.png)
+![](https://github.com/joshtechentin/Treasure-Hunters/blob/Feasiblity/HelloWorldAnthony.png)
 
-![](https://github.com/joshtechentin/Treasure-Hunters/blob/master/helloworldpython.png)
+![](https://github.com/joshtechentin/Treasure-Hunters/blob/Feasiblity/helloworldpython.png)
 
-![](https://github.com/joshtechentin/Treasure-Hunters/blob/master/Matt's%20Hello%20World.png)
+![](https://github.com/joshtechentin/Treasure-Hunters/blob/Feasiblity/Matt's%20Hello%20World.png)
 
-![](https://github.com/joshtechentin/Treasure-Hunters/blob/master/josh%20hello%20world.png)
+![](https://github.com/joshtechentin/Treasure-Hunters/blob/Feasiblity/josh%20hello%20world.png)
 
