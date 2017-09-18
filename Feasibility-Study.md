@@ -29,6 +29,14 @@ GitHub will be hosting our code repository. Our Master branch will contain the u
 
 **Anthony Dowling:** Anthony will serve as a human debugger when it comes to the code. He will also help with game logic and physics, as well as serving as a constant stream of great ideas to implement or ways to work around issues with the game. 
 
+## Non-Trivial Requirements
+
+## Test Plan
+
+Standard Unit and System testing will work for the game application to make sure the basic functionality works. As for gameplay testing, the game will have to be played with each tool to confirm all interactions work as intended, both in terms of "this does what it's intended to in the game and gives the right items/points" and "all sprites work together in a cohesive and fluid manner." For balance of characters (if we wanted to go that far), the game could be passed around to friends to see how they thing each character stacks up compared to others. 
+
+## Deliverables and Milestones
+
 ## Anthony's "Hello World"
 ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/HelloWorldAnthony.png)
 ## Caitlin's "Hello World"
