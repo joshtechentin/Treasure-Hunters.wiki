@@ -6,3 +6,7 @@
 
 ### Git Bootcamp - Finished 9/8/2017 (1 hr)
    Started and completed the Git Bootcamp
+
+### Meeting 2 - Feasibility and Pygame Hello World (2 hrs)
+   Brought a finished "Hello World" created in Pygame to the meeting as we created the feasibility report and added some info to it. Discussed more features of the game and also how we could implement them.
+
