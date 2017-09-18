@@ -5,7 +5,7 @@
 ## Overview
 
 ## Languages
-We'll be using Python 3.1 for our languages. This is due to the fact that pygame is an easily accessible and useful for making games like what we're looking at.
+We'll be using Python 3.1 for our languages. This is due to the fact that the _pygame_ library is easily accessible and useful for making games like what we're looking at. We'll also be making heavy use of the _socket_ library, as this is an effective method of communicating between computers, which will be an integral part of the multiplayer functionality.
 
 ## Frameworks, Libraries and API's
 
