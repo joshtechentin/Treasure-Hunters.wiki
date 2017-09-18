@@ -21,6 +21,13 @@ GitHub will be hosting our code repository. Our Master branch will contain the u
 ## Organization of the Game
 
 ## Division of Labor
+**Josh Techentin:** Josh will be in charge of making the main game logic and physics for the game. He will further be responsible for helping with the random map generator algorithm and the server/client used for the game.
+
+**Matt Schuch:**
+
+**Caitlin Crowe:**
+
+**Anthony Dowling:**
 
 ## Anthony's "Hello World"
 ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/HelloWorldAnthony.png)
