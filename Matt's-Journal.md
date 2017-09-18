@@ -7,3 +7,7 @@ https://imgur.com/gallery/LmvLS
 
 # _**Meeting 2 - Baby Program's First Words** (1 hour)_
 Installed Python and Pygame, and worked on a test server/client to transfer data in our program for the feasibility report. At the end, we had a program that allowed us to communicate between each other (providing we specified the IP address). For the feasibility report, we intend to get this to work using Pygame as an GUI. If possible, I'd personally like to have it working beyond the requirements of specifying an IP address.
+
+# _**Meeting 3 - This is Feasible, We Swear** (3 hour)_
+
+Met with the team and went over the feasibility statement, with everyone taking a certain part of the statement and working on it. Afterwards, we created the powerpoint for the presentation and agreed on who'd discuss what. Took a while, but nothing in particular.
