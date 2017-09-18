@@ -5,6 +5,7 @@
 ## Overview
 
 ## Languages
+We'll be using Python 3.1 for our languages. This is due to the fact that pygame is an easily accessible and useful for making games like what we're looking at.
 
 ## Frameworks, Libraries and API's
 
