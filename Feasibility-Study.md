@@ -1,6 +1,6 @@
 ## Team Indiana Jones
 ---
-**Josh Techentin**, **Caitlin Crowe**, **Anthony Dowling**, **Matt Schuch**
+**Josh Techentin**       **Caitlin Crowe**       **Anthony Dowling**       **Matt Schuch**
 ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/class%20examples.png)
 
 ## Overview
