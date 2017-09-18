@@ -9,6 +9,11 @@ For our project, we're seeking to create an interactive treasure-hunting game. T
 We'll be using Python 3.1 for our languages. This is due to the fact that the _pygame_ library is easily accessible and useful for making games like what we're looking at. We'll also be making heavy use of the _socket_ library, as this is an effective method of communicating between computers, which will be an integral part of the multiplayer functionality.
 
 ## Frameworks, Libraries and API's
+We will be using the IDLE IDE for all of our Python coding, as that is the simplest one to use, and it links to the pygame library extremely easily.
+
+The pygame library is the main graphics library we will be using for our project. This library gives us access to a variety of functions and classes that make it possible to implement graphics in our program.
+
+The random, math, os, and socket libraries will also be needed for this project. The random library will be needed for our random map generation algorithm. The math library will be needed for any advanced mathematical operations we may need for our program. The os library is needed to perform a system call to exit the program when the user wants to quit. Finally, the socket library is needed to send data across computers for the wireless multiplayer option.
 
 ## Code Repository Organization
 GitHub will be hosting our code repository. Our Master branch will contain the up-to-date working program; commits will only be pushed to this branch when the program is running as intended at any given point in time. A Feasibility branch contains evidence of what we created to demonstrate the feasibility of our project. We will have a third branch that will contain the most current version of the project, including code that needs any form of debugging or testing.
