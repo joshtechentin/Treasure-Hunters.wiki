@@ -3,6 +3,7 @@
 **Caitlin Crowe**, **Anthony Dowling**, **Matt Schuch**, **Josh Techentin**
 
 ## Overview
+For our project, we're seeking to create an interactive treasure-hunting game. The user (or users) will be placed into a randomly generated world with the objective to use whatever tool is provided to them in order to craft other tools/structures in order to accumulate treasures and points. After a set amount of time, the game will end, tallying up everything the player found and created to tally up their score. For single player games, the goal will be to accumulate a certain score within the time limit. For multiplayer games, the goal will be to accumulate as many points as possible within the time limit with the objective of having more than the opponent by the end. For multiplayer games, two (maybe more?) users will connect wirelessly via a P2P network, and will be provided the same world to interact with, for the sake of fair gameplay.
 
 ## Languages
 We'll be using Python 3.1 for our languages. This is due to the fact that the _pygame_ library is easily accessible and useful for making games like what we're looking at. We'll also be making heavy use of the _socket_ library, as this is an effective method of communicating between computers, which will be an integral part of the multiplayer functionality.
