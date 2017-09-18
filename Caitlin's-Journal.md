@@ -16,3 +16,4 @@ Added my technical strengths and growth areas to the Prospectus. Also proof-read
 
 **9/15/17 (1.5 hours):** Met with group to make sure everyone was able to create their own "Hello World" program. Also discussed our Feasibility report in more detail.
 
+**9/18/17 (2 hours):** Caught up with journal entries, cleaned up and organized the GitHub branches, and worked on the Feasibility report.
