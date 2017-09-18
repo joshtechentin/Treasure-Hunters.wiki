@@ -27,7 +27,7 @@ GitHub will be hosting our code repository. Our Master branch will contain the u
 
 **Caitlin Crowe:**
 
-**Anthony Dowling:**
+**Anthony Dowling:** Anthony will serve as a human debugger when it comes to the code. He will also help with game logic and physics, as well as serving as a constant stream of great ideas to implement or ways to work around issues with the game. 
 
 ## Anthony's "Hello World"
 ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/HelloWorldAnthony.png)
