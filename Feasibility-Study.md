@@ -37,6 +37,17 @@ GitHub will be hosting our code repository. Our Master branch will contain the u
 Standard Unit and System testing will work for the game application to make sure the basic functionality works. As for gameplay testing, the game will have to be played with each tool to confirm all interactions work as intended, both in terms of "this does what it's intended to in the game and gives the right items/points" and "all sprites work together in a cohesive and fluid manner." For balance of characters (if we wanted to go that far), the game could be passed around to friends to see how they thing each character stacks up compared to others. 
 
 ## Deliverables and Milestones
+**Sprint 1**
+- Working movement in game (character can move on screen)
+- Random generation prototype working
+- Basic spriting (up/down/left/right facing for characters, basic level objects)
+- Main menu
+
+**Sprint 2**
+- 
+- 
+- 
+- 
 
 ## Anthony's "Hello World" ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/Anthony%20Sprite%20mid.png)
 ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/HelloWorldAnthony.png)
