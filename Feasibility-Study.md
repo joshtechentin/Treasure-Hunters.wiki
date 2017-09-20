@@ -39,6 +39,8 @@ If a map is generated that a player likes, they can save it and play it again at
 
 ## Non-Trivial Requirements
 
+The requirements for this project that simply cannot be done without is a working GUI for the game, moving characters, wireless P2P multiplayer for at least two players, a high-score board for singleplayer, a main menu, and an interactive game world. These are the are the bare minimum features of our game, so to release the game without any of these things would be releasing an incomplete project. 
+
 ## Test Plan
 
 Standard Unit and System testing will work for the game application to make sure the basic functionality works. As for gameplay testing, the game will have to be played with each tool to confirm all interactions work as intended, both in terms of "this does what it's intended to in the game and gives the right items/points" and "all sprites work together in a cohesive and fluid manner." For balance of characters (if we wanted to go that far), the game could be passed around to friends to see how they thing each character stacks up compared to others. 
