@@ -44,10 +44,10 @@ Standard Unit and System testing will work for the game application to make sure
 - Main menu
 
 **Sprint 2**
-- 
-- 
-- 
-- 
+- Stuff
+- Stuff
+- Stuff
+- Stuff
 
 ## Anthony's "Hello World" ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/Anthony%20Sprite%20mid.png)
 ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/HelloWorldAnthony.png)
