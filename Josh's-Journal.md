@@ -13,3 +13,5 @@ Git bootcamp screenshot: https://imgur.com/DqSevh3
 9/14/2017 (0.5 hours) Made a simple Hello World program.
 
 9/15/2017 (2 hours) Improved my hello world program and worked on the feasibility report.
+
+9/18/2017 (2 hours) Worked on feasibility document and prepared for our feasibility presentation.
