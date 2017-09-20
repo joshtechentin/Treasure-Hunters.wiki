@@ -54,10 +54,10 @@ Standard Unit and System testing will work for the game application to make sure
 - Integrated server and client
 
 **Sprint 2**
-- Stuff
-- Stuff
-- Stuff
-- Stuff
+- Spriting complete
+- Single player complete
+- Basic high score board working 
+- Basic multiplayer functioning
 
 ## Anthony's "Hello World" ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/Anthony%20Sprite%20mid.png)
 ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/HelloWorldAnthony.png)
