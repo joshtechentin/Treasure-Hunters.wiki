@@ -20,6 +20,13 @@ The random, math, os, and socket libraries will also be needed for this project.
 GitHub will be hosting our code repository. Our Master branch will contain the up-to-date working program; commits will only be pushed to this branch when the program is running as intended at any given point in time. A Feasibility branch contains evidence of what we created to demonstrate the feasibility of our project. We will have a third branch that will contain the most current version of the project, including code that needs any form of debugging or testing.
 
 ## Organization of the Game
+At the game startup, the users will be at a main menu that allows them to select a single player game, a multiplayer game, or configure the game settings or controls in an options menu.
+
+If the user selects single player game, they can choose a character they want to play as, and then are thrown into a randomly generated map filled with treasure. They have a set time limit to collect as much treasure as they can. Each character starts with at least one tool to find treasure, but they can find additional tools on the map. When time has run out, their treasure is counted up and compared to the current high scores. If they achieve a high score, their score will be added to the record and saved for future users to view.
+
+A multiplayer game works in a similar way, but one user has to host while another has to join to establish the server/client relationship and data can be transferred. The gameplay is the same, but instead of competing for a high score, you're competing with the other player. The opposing player's key inputs are sent over the server and the program calculates their actions along with yours. In multiplayer, both players affect each others' maps, so you need to be faster and smarter than your opponent to win! Each player must select a different character to play as, so make sure you understand the benefits/disadvantages of each player before participating.
+
+If a map is generated that a player likes, they can save it and play it again at a later date either in single player or multiplayer.
 
 ## Division of Labor
 **Josh Techentin:** Josh will be in charge of making the main game logic and physics for the game. He will further be responsible for helping with the random map generator algorithm and the server/client used for the game.
