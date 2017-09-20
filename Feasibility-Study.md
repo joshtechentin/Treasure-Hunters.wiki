@@ -26,7 +26,7 @@ GitHub will be hosting our code repository. Our Master branch will contain the u
 
 **Matt Schuch:** Matt will be responsible for the game's graphics and art. He will also be helping to program character gameplay (both general and character specific) and interactions with the world.
 
-**Caitlin Crowe:**
+**Caitlin Crowe:** Caitlin will focus on the server/client as well as the multiplayer functions, which will depend heavily on the functionality of the server/client. She will also help with general debugging.
 
 **Anthony Dowling:** Anthony will serve as a human debugger when it comes to the code. He will also help with game logic and physics, as well as serving as a constant stream of great ideas to implement or ways to work around issues with the game. 
 
