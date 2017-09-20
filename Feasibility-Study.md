@@ -42,6 +42,7 @@ Standard Unit and System testing will work for the game application to make sure
 - Random generation prototype working
 - Basic spriting (up/down/left/right facing for characters, basic level objects)
 - Main menu
+- Integrated server and client
 
 **Sprint 2**
 - Stuff
