@@ -15,3 +15,9 @@ Git bootcamp screenshot: https://imgur.com/DqSevh3
 9/15/2017 (2 hours) Improved my hello world program and worked on the feasibility report.
 
 9/18/2017 (2 hours) Worked on feasibility document and prepared for our feasibility presentation.
+
+9/20/2017 (1.5 hours) Created the base .py files for our game.
+
+9/21/2017 (1 hours) Added more classes and functions to the .py files.
+
+Total time: 10.5 hours
