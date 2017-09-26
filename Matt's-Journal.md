@@ -11,3 +11,7 @@ Installed Python and Pygame, and worked on a test server/client to transfer data
 # _**Meeting 3 - This is Feasible, We Swear** (3 hours)_
 
 Met with the team and went over the feasibility statement, with everyone taking a certain part of the statement and working on it. Afterwards, we created the powerpoint for the presentation and agreed on who'd discuss what. Took a while, but nothing in particular.
+
+# _**Meeting 4 - Divvying Up The Load, plus Animating Josh** (2 hours)_
+
+Met with the team and divided up who's doing what. I chose to handle the graphics, and it was decided to split each frame of animation into it's own file, for the sake of ease of use in pygame. Spend time afterwards creating sprites for Josh's character to use.
