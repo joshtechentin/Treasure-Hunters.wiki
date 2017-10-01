@@ -15,3 +15,7 @@ Met with the team and went over the feasibility statement, with everyone taking 
 # _**Meeting 4 - Divvying Up The Load, plus Animating Josh** (2 hours)_
 
 Met with the team and divided up who's doing what. I chose to handle the graphics, and it was decided to split each frame of animation into it's own file, for the sake of ease of use in pygame. Spend time afterwards creating sprites for Josh's character to use.
+
+# _**Animating Me** (2 hours)_
+
+Spend two hours creating and separating up sprites for my character to use.
