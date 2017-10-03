@@ -19,3 +19,11 @@ Met with the team and divided up who's doing what. I chose to handle the graphic
 # _**Animating Me** (2 hours)_
 
 Spend two hours creating and separating up sprites for my character to use.
+
+# _**Meeting 5 - I'm Calling, But You Won't Answer, plus Animating Caitlin** (2 hours)_
+
+Spent an hour meeting, playing catchup, and discussing potential solutions to the issue Caitlin was facing with connecting two computers to each other. Spend an hour afterwards creating and separating up sprites for Caitlin's character to use.
+
+# _**Animating Anthony** (1.5 hours)_
+
+Spend an hour and a half creating and separating up sprites for Anthony's character to use.
