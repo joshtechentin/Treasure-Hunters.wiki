@@ -18,6 +18,10 @@ Git bootcamp screenshot: https://imgur.com/DqSevh3
 
 9/20/2017 (1.5 hours) Created the base .py files for our game.
 
-9/21/2017 (1 hours) Added more classes and functions to the .py files.
+9/21/2017 (1 hour) Added more classes and functions to the .py files.
 
-Total time: 10.5 hours
+9/26/2017 (1 hour) Added a bit more to the bases of the random generation algorithms.
+
+10/1/2017 (3 hours) Brainstormed ideas on how to make the random map generation algorithm work.
+
+Total time: 13.5 hours
