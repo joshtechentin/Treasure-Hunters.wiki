@@ -27,3 +27,7 @@ Spent an hour meeting, playing catchup, and discussing potential solutions to th
 # _**Animating Anthony** (1.5 hours)_
 
 Spend an hour and a half creating and separating up sprites for Anthony's character to use.
+
+# _**Client or Server? Why not both?** (0.5 hours)_
+
+Spend a half hour creating one python program that acts as both server and client.
