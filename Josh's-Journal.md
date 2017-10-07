@@ -26,4 +26,8 @@ Git bootcamp screenshot: https://imgur.com/DqSevh3
 
 10/2/2017 (3 hours) Met with team to discuss progress and worked on implementing the random map generation algorithm.
 
-Total time: 16.5 hours
+10/5/2017 (4 hours) Brainstormed/created more of the random map generation algorithm.
+
+10/6/2017 (3 hours) Met with team and finished random map generation algorithm.
+
+Total time: 23.5 hours
