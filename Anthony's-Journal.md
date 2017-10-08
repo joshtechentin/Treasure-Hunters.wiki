@@ -10,3 +10,9 @@
 ### Meeting 2 - Feasibility and Pygame Hello World (2 hrs)
    Brought a finished "Hello World" created in Pygame to the meeting as we created the feasibility report and added some info to it. Discussed more features of the game and also how we could implement them.
 
+### Meeting Before Sprint 1 - Working on the Game (2.5 hrs)
+   Began to create the collision detection logic as well as other logic to use in the collision detection method. Specifically an "isSolid" method to check if terrain in the game is something that the player should be able to move through or not.
+
+### Working on Collision Detection (4 hrs)
+   Worked on implementing the method for collision detection, and lost all progress when the power went out. Immediately packed up and went into town for access to the internet and redid the previous work. Finished collision detection.
+
