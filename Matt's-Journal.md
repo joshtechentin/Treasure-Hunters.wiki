@@ -16,7 +16,7 @@ Met with the team and went over the feasibility statement, with everyone taking 
 
 Met with the team and divided up who's doing what. I chose to handle the graphics, and it was decided to split each frame of animation into it's own file, for the sake of ease of use in pygame. Spend time afterwards creating sprites for Josh's character to use.
 
-# _Animating Me (2 hours)_
+# _**Animating Me** (2 hours)_
 
 Spend two hours creating and separating up sprites for my character to use.
 
@@ -24,11 +24,11 @@ Spend two hours creating and separating up sprites for my character to use.
 
 Spent an hour meeting, playing catchup, and discussing potential solutions to the issue Caitlin was facing with connecting two computers to each other. Spend an hour afterwards creating and separating up sprites for Caitlin's character to use.
 
-# _Animating Anthony (1.5 hours)_
+# _**Animating Anthony** (1.5 hours)_
 
 Spend an hour and a half creating and separating up sprites for Anthony's character to use.
 
-# _Client or Server? Why not both? (0.5 hours)_
+# _**Client or Server? Why not both?** (0.5 hours)_
 
 Spend a half hour creating one python program that acts as both server and client.
 
@@ -36,7 +36,7 @@ Spend a half hour creating one python program that acts as both server and clien
 
 Spent two hours meeting and attempting to diagnose why we couldn't get my client/server program to talk to itself over two computers. The issue *could* be that GVSU doesn't want to let a program with the same name run on the same server.
 
-# _Sprint 1 Document Touch-Ups (0.5 hours)_
+# _**Sprint 1 Document Touch-Ups** (0.5 hours)_
 
 Spend a half hour touching up the Sprint 1 document.
 
