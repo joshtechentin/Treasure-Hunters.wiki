@@ -4,7 +4,7 @@ Anthony Dowling,
 Matt Schuch, 
 Josh Techentin
 
-Intended Progress: By Sprint #1 we expected to have the spine of our game completed, including the following features: a random map generation algorithm, a way to connect players so that our multiplayer functionality would be playable, a main menu, and basic spriting done as well. 
+Intended Progress: By Sprint #1 we expected to have the spine of our game completed, including the following features: a random map generation algorithm, a way to connect players so that our game could send data to lay the blueprint for our multiplayer, a main menu, and basic spriting done as well. 
 
 Progress Reflection: The progress we made mostly reflects the progress that we intended to have at this point. We have created the map generation algorithm and collision detection, we have a framework for connecting players for multiplayer functionality, and we also having a main menu and spriting done. 
 
