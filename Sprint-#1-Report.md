@@ -1,7 +1,7 @@
-Sprint #1 Report
-Caitlin Crowe
-Anthony Dowling 
-Matt Schuch 
+Sprint #1 Report:
+Caitlin Crowe,
+Anthony Dowling,
+Matt Schuch, 
 Josh Techentin
 
 Intended Progress: By Sprint #1 we expected to have the spine of our game completed, including the following features: a random map generation algorithm, collision detection between the player and terrain objects, a way to connect players so that our multiplayer functionality would be playable, a main menu, and basic spriting done as well. 
