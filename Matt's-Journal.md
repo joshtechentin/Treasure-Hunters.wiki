@@ -31,3 +31,15 @@ Spend an hour and a half creating and separating up sprites for Anthony's charac
 # _**Client or Server? Why not both?** (0.5 hours)_
 
 Spend a half hour creating one python program that acts as both server and client.
+
+# _**Meeting 6 - Server Issues 2: Server Strikes Back** (2 hours)_
+
+Spent two hours meeting and attempting to diagnose why we couldn't get my client/server program to talk to itself over two computers. The issue *could* be that GVSU doesn't want to let a program with the same name run on the same server.
+
+# _**Sprint 1 Document Touch-Ups** (0.5 hours)_
+
+Spend a half hour touching up the Sprint 1 document.
+
+# _**Meeting 7 - Server Issues 3: Warped** (1.5 hours)_
+
+Spent an hour and a half meeting and attempting to diagnose why we couldn't get my client/server program to talk to itself over two computers... again. Renaming the server didn't fix the problem. Mysteriously, we attempted to run the client/server that we _**had**_ working, in order to go back to where we were and work from there, and that no longer works. This will require more analysis.
