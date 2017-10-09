@@ -17,3 +17,21 @@ Added my technical strengths and growth areas to the Prospectus. Also proof-read
 **9/15/17 (1.5 hours):** Met with group to make sure everyone was able to create their own "Hello World" program. Also discussed our Feasibility report in more detail.
 
 **9/18/17 (2 hours):** Caught up with journal entries, cleaned up and organized the GitHub branches, and worked on the Feasibility report.
+
+**9/25/17 (1 hour):** Delegated portions of the project. I took the server/client. 
+
+**9/27/17 (3 hours):** Researched ways to avoid needing the server's IP. Created a simple echoing UDP server/client to replace the TCP server/client, hoping that it will not require the server's IP.
+
+**9/29/17 (2 hours):** Tested the UDP server/client on GVSU's network. It did not work. Brainstormed more ideas and asked group how they would like to proceed. They decided to try to use an ethernet to avoid needing the server's IP.
+
+**10/2/17 (45 min):** Met with group and discussed our progress. Spoke with the professor to get help with using an ethernet cable, and found out that we could not avoid that. Started to brainstorm possible solutions.
+
+**10/3/17 (1 hour):** Created a wireframe and showed the group my idea on how to handle inputting the server's IP in a user friendly manner.
+
+**10/4/17 (4 hours):** Implemented my idea on how to handle inputting the server's IP in a user friendly manner. Got it working perfectly on my home network.
+
+**10/6/17 (2 hours):** Met with group and tested the server/client. The server and client weren't communicating, so Matt and I made several different attempts to get it working. I determined that GVSU's network seems to be blocking the file because it has the same name and is trying to communicate across different computers.
+
+**10/8/17 (30 min):** Bought an ethernet cable and tested the server/client across two of my laptops. It worked.
+
+**10/9/17 (2 hours):** Tested the laptops with the ethernet cable at GVSU, just to be sure it would work and it did. Met with group to prep for the Sprint 1 presentation and discuss Sprint 2.
