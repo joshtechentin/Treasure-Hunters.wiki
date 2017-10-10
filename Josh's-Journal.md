@@ -30,4 +30,10 @@ Git bootcamp screenshot: https://imgur.com/DqSevh3
 
 10/6/2017 (3 hours) Met with team and finished random map generation algorithm.
 
-Total time: 23.5 hours
+10/7/2017 (3 hours) Retrieved Anthony's code on the movement/collision detection, modified it, and combined it with my random map generation algorithm.
+
+10/8/2017 (7 hours) Made adjustments to the random generation algorithm, the movement code, the collision detection code, added the main menu and multiple characters, implemented character sprite animations, and ensured everything ran properly for the sprint 1 presentation.
+
+10/9/2017 (2.5 hours) Met with team to complete sprint report, plan presentation, and try to fix collision detection.
+
+Total time: 36 hours
