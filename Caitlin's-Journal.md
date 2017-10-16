@@ -35,3 +35,5 @@ Added my technical strengths and growth areas to the Prospectus. Also proof-read
 **10/8/17 (30 min):** Bought an ethernet cable and tested the server/client across two of my laptops. It worked.
 
 **10/9/17 (2 hours):** Tested the laptops with the ethernet cable at GVSU, just to be sure it would work and it did. Met with group to prep for the Sprint 1 presentation and discuss Sprint 2.
+
+**10/11/17 (30 min):** Met with Josh for a few minutes to decide how we wanted to handle the workload for Sprint 2. Worked a little bit on trying to get the server/client to run on the GVSU network.
