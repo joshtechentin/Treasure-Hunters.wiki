@@ -43,3 +43,7 @@ Spend a half hour touching up the Sprint 1 document.
 # _**Meeting 7 - Server Issues 3: Warped** (1.5 hours)_
 
 Spent an hour and a half meeting and attempting to diagnose why we couldn't get my client/server program to talk to itself over two computers... again. Renaming the server didn't fix the problem. Mysteriously, we attempted to run the client/server that we _**had**_ working, in order to go back to where we were and work from there, and that no longer works. This will require more analysis.
+
+## _**A Whole New World** (1 hour)_
+
+Spend an hour creating sprites for the world to use in various biomes. Specifically, sprites for grass, trees, rocks, ice, and snow. 
