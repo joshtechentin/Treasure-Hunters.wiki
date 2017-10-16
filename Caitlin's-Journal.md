@@ -38,4 +38,6 @@ Added my technical strengths and growth areas to the Prospectus. Also proof-read
 
 **10/11/17 (30 min):** Met with Josh for a few minutes to decide how we wanted to handle the workload for Sprint 2. Worked a little bit on trying to get the server/client to run on the GVSU network.
 
-**Total: 32 hours 25 minutes**
+**10/16/17 (2 hours 20 min):** Met with Josh and Matt for a brief meeting on the project's current progress. Then updated the server so that it will timeout by itself and close its socket if the client fails to connect in a reasonable amount of time (currently, this is mostly for debugging purposes). The next step will be to try to connect on the GVSU network again.
+
+**Total: 34 hours 45 minutes**
