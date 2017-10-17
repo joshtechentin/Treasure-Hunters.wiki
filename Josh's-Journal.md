@@ -36,4 +36,10 @@ Git bootcamp screenshot: https://imgur.com/DqSevh3
 
 10/9/2017 (2.5 hours) Met with team to complete sprint report, plan presentation, and try to fix collision detection.
 
-Total time: 36 hours
+10/12/2017 (1 hour) Started implementing tool usage.
+
+10/13/2017 (1 hour) Finished implementing tool usage and tool cycling.
+
+10/16/2017 (1 hour) Met with team to go over work division and implemented (some) updated sprites.
+
+Total time: 39 hours
