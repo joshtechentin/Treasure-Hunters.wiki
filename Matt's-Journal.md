@@ -47,3 +47,11 @@ Spent an hour and a half meeting and attempting to diagnose why we couldn't get 
 ## _**A Whole New World** (1 hour)_
 
 Spend an hour creating sprites for the world to use in various biomes. Specifically, sprites for grass, trees, rocks, ice, and snow. 
+
+## _**Crafting Tools for Crafting** (1 hour)_
+
+Spend an hour creating sprites for the tools the player would use to manipulate the world.
+
+# _**Meeting 8 - Come Together, Right now** (1.5 hour)_
+
+Spent an hour meeting with the team, discussing server issues, settling where we are, and drawing up sprites to make the game look better overall. Also edited the main code to allow for custom destroyed terrain sprites for each type of terrain. 
