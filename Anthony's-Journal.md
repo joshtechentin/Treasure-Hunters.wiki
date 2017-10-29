@@ -17,11 +17,11 @@
    Worked on implementing the method for collision detection, and lost all progress when the power went out. Immediately packed up and went into town for access to the internet and redid the previous work. Finished collision detection.
 
 
-### Inventory, Game Clock (4 hours):
+### Inventory, Game Clock (4 hours)
     Worked on implementing an inventory for the user to  see their tools. Also worked on implementing the game clock briefly. 
 
-### Clock and Inventory Again (4 hours):
+### Clock and Inventory Again (4 hours)
     Spent much of the day doing research on the game clock and finally putting it on the back burner when making headway on how to implement the inventory. Pushed the working inventory. 
 
-### Sprint #2 Report (45 minutes):
+### Sprint #2 Report (45 minutes)
     Worked on the second sprint report, mostly finishing it. 
