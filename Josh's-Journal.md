@@ -42,4 +42,20 @@ Git bootcamp screenshot: https://imgur.com/DqSevh3
 
 10/16/2017 (1 hour) Met with team to go over work division and implemented (some) updated sprites.
 
-Total time: 39 hours
+10/18/2017 (3 hours) Met with team to discuss progress and worked on fixing some of the bugs in the collision detection.
+
+10/20/2017 (1 hour) Created basic treasure sprites to use as placeholders in the game and started implementing the treasure in the game.
+
+10/21/2017 (2 hours) Implemented treasure in the game by adding it to the random map generation algorithm.
+
+10/23/2017 (2 hours) Met with team to try to get server/client to work and tried to fix collision bugs.
+
+10/25/2017 (2 hours) Met with team to discuss how to fix the networking bugs with Professor Kalafut, and tried to fix collision bugs.
+
+10/26/2017 (2 hours) Created methods to save and load default settings and high scores
+
+10/27/2017 (3 hours) Talked with team about preparing for Sprint 2, tried implementing the inventory/timer, and tried fixing minor collision detection bug
+
+10/28/2017 (5 hours) Implemented high scores, settings, tool animations, an end screen, and fixed the biome generation algorithm.
+
+Total time: 59 hours
