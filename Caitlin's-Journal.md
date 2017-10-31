@@ -39,5 +39,19 @@ Added my technical strengths and growth areas to the Prospectus. Also proof-read
 **10/11/17 (30 min):** Met with Josh for a few minutes to decide how we wanted to handle the workload for Sprint 2. Worked a little bit on trying to get the server/client to run on the GVSU network.
 
 **10/16/17 (2 hours 20 min):** Met with Josh and Matt for a brief meeting on the project's current progress. Then updated the server so that it will timeout by itself and close its socket if the client fails to connect in a reasonable amount of time (currently, this is mostly for debugging purposes). The next step will be to try to connect on the GVSU network again.
+**
+**10/23/17 (1 hour):** Met with Josh and Matt to test the server and client. It was still not working on GVSU's network or through ethernet, so we discussed how we should move forward from here. We decided to meet with Professor Kalafut and if he cannot help us, we plan to scrap the server/client and create an AI a player can play against.
 
-**Total: 34 hours 45 minutes**
+**10/24/17 (15 min):** Ran the server and client at home and confirmed that the server and client were completely functional through the wifi and through the ethernet. For some reason it is just not working at GVSU or with Josh's or Matt's laptops.
+
+**10/25/17 (3 hours):** Met with Josh and Matt again to go see Professor Kalafut. Kalafut was able to identify why the wifi wasn't working (we were using the wrong IP address). He also suggested a couple reasons why the ethernet cable may not be working with some of our laptops. Afterwards, I fixed the server and client so that they used the correct IP address.
+
+**10/26/17 (5 hours):** Completed my final tests with the basic echo server/client before integrating the server and client into the game. Created the menu options to handle hosting and server and the client. Tested and debugged as I went to make sure it functioned properly.
+
+**10/28/17 (2 hours):** Drastically cleaned up my portion of the code and made the multiplier portion of the main menu look significantly cleaner.
+
+**10/29/17 (30 min):** Read over the sprint 2 report and made my edits to it. Also did peer evaluations.
+
+**10/30/17 (2 hours and 30 min):** Met with Josh and Matt to prepare for the sprint 2 presentation and discuss what we would like to accomplish for sprint 3. I began working on handling character selection and map generation for multiplayer.
+
+**Total: 49 hours**
