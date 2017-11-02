@@ -55,3 +55,19 @@ Spend an hour creating sprites for the tools the player would use to manipulate 
 # _**Meeting 8 - Come Together, Right now** (1.5 hour)_
 
 Spent an hour meeting with the team, discussing server issues, settling where we are, and drawing up sprites to make the game look better overall. Also edited the main code to allow for custom destroyed terrain sprites for each type of terrain. 
+
+# _**Meeting 9 - Server Issues 4: Wrath of Pygame** (2 hours)_
+
+Met with team to try to get server/client to work and tried to fix collision bugs.
+
+# _**Meeting 10 - The Server Finally Bloody Works** (1 hour)_
+
+Spent an hour with the team, discussing how to fix the networking bugs with Professor Kalafut.
+
+# _**Meeting 11 - Setting the Stage** (3 hours)_
+
+Talked with team about preparing for Sprint 2, tried implementing the inventory/timer, and tried fixing minor collision detection bug
+
+## _**Uncharted Territory** (4 hours)_
+
+Spend four hours creating sprites for a new biome (farm), a tool to manipulate it (sickle), a tool to crush ice (hammer), as well as graphics for the HUD.
