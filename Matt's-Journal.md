@@ -71,3 +71,7 @@ Talked with team about preparing for Sprint 2, tried implementing the inventory/
 ## _**Uncharted Territory** (4 hours)_
 
 Spend four hours creating sprites for a new biome (farm), a tool to manipulate it (sickle), a tool to crush ice (hammer), as well as graphics for the HUD.
+
+## _**Expanding My Horizons** (2 hours)_
+
+Spend two hours implementing the farm biome and the hammer/scythe tools into the game.
