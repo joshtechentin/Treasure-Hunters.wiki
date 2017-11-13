@@ -24,3 +24,17 @@
 
 ### Sprint #2 Report (45 minutes)
     Worked on the second sprint report, mostly finishing it. 
+
+### Reworking the Inventory (3 hrs):
+    After all pushes had been made last sprint, the original inventory did not work anymore, and needed to be different from what was originally intended. Brainstormed and tried a couple of different approaches, but ultimately decided to wait until the meeting that was coming up to finalize an approach.
+
+### Team meeting (2 hrs):
+    Met with the team and talked about the multiplayer issues that had been happening as well as ironed out details about the inventory and other graphical details/changes that needed to be made.
+
+## Creating the Final Inventory, Setting Character's Starting Tools, and Invalid Image (7 hours):
+   Went through all the code and still mulled over how to change the inventory to what we needed. After taking some time to set the character's starting tool set for the game, I came up with an idea for the inventory. Spent time making the code work and debugging it, then moved on to the aesthetic portion. Made and image for the tools that had not been gathered yet, as well as changed the images in real time for when the character switched the current tool. Pushed the changes.
+
+## Sprint #3 Document (30 min):
+   Created and put together the document for sprint 3.
+
+Total Hours: 34.25
