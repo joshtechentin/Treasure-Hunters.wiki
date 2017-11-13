@@ -54,4 +54,18 @@ Added my technical strengths and growth areas to the Prospectus. Also proof-read
 
 **10/30/17 (2 hours and 30 min):** Met with Josh and Matt to prepare for the sprint 2 presentation and discuss what we would like to accomplish for sprint 3. I began working on handling character selection and map generation for multiplayer.
 
-**Total: 49 hours**
+**11/3/17 (2 hours):** Finished character selection for multiplayer and started to setup the map sending.
+
+**11/4/17 (1 hour):** Worked on sending the grid from server to client, but didn't get very far.
+
+**11/5/17 (9 hours):** Tried multiple attempts to get the grid to send from server to client. I didn't get much success. I discussed different sending ideas with the group and decided to try sending the map piece by piece.
+
+**11/8/17 (3 hours and 30 min):** Met with the group and worked on sending the grid. Josh and I got the grid to start sending the grid as long as it is 33x33. Then merged my code with everyone else's.
+
+**11/10/17 (1 hour 30 min):** Fixed the printTextToScreen errors from my code and also fixed an error that caused the multiplayer to jump straight to host.
+
+**11/18/17 (2 hours):** Helped Josh work through the last few bits of multiplayer that he was trying to finish up.
+
+**11/13/17 (1 hour 30 min):** Caught up on my journal and met with group to discuss the sprint 3 presentation.
+
+**Total: 67 hours and 30 minutes**
