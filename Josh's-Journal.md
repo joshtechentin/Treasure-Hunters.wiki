@@ -58,4 +58,16 @@ Git bootcamp screenshot: https://imgur.com/DqSevh3
 
 10/28/2017 (5 hours) Implemented high scores, settings, tool animations, an end screen, and fixed the biome generation algorithm.
 
-Total time: 59 hours
+11/1/2017 (1 hour) Made simple pseudocode outlining multiplayer code needed.
+
+11/2/2017 (4 hours) Added farm biome, added new tools to game (with placeholder sprite animations), made the menus better, and added the bridge as a map pickup.
+
+11/6/2017 (2 hours) Made the main menu much better and more intuitive for the user.
+
+11/8/2017 (2 hours) Fixed some minor problems with the code and implemented Matt's graphics into the new tools and biome.
+
+11/11/2017 (4 hours) Completed implementation of inventory system, added pseudo random spreading of tools to the map, and added the better-looking borders to the program.
+
+11/12/2017 (5 hours) Completed implementation of multiplayer functionality for Sprint 3 and helped write the Sprint report.
+
+Total time: 77 hours
