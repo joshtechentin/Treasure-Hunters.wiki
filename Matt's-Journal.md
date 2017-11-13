@@ -75,3 +75,11 @@ Spend four hours creating sprites for a new biome (farm), a tool to manipulate i
 ## _**Expanding My Horizons** (2 hours)_
 
 Spend two hours implementing the farm biome and the hammer/scythe tools into the game.
+
+## _**Couple of Bug Fixes** (1 hour)_
+
+Fixed a couple of bugs.
+
+## _**Finishing That Artistic Touch** (1 hour)_
+
+Added a couple finishing sprites to make the game just a bit better.
