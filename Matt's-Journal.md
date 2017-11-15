@@ -83,3 +83,5 @@ Fixed a couple of bugs.
 ## _**Finishing That Artistic Touch** (1 hour)_
 
 Added a couple finishing sprites to make the game just a bit better.
+
+### _**Net Total: 36.5 Hours**_
