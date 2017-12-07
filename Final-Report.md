@@ -4,9 +4,9 @@
 ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/TH.png)
 _Figure 1 - Main Menu_
 
-###**Abstract:** The Treasure Hunters game is an attempt to pay homage to the arcade games of old, and create an experience of competition, whether with one's self, or a friend. The game's graphics are based off of the graphics from games like _The Binding of Isaac_ and other similar games, while the functionality and gameplay is merely a culmination of many games that we, the developers, have played over the years. The game is meant to spark the competitive spirit in the user, since they only have a limited time to collect treasure all across the map, using the treasure hunting tools provided to unearth said treasure. The user is allowed to select a mode to play (single player or multiplayer), and then their character. After these selections they are dropped onto the map, having the tools necessary to excavate the biome that they are currently in, while also being able to find tools to aid in hunting treasure in other biomes. To create the competitive edge, the player is given 3 minutes to collect as much treasure as they can, either competing with the high scores of previous previous players, or directly with another player during a multiplayer match.
+### **Abstract:** The Treasure Hunters game is an attempt to pay homage to the arcade games of old, and create an experience of competition, whether with one's self, or a friend. The game's graphics are based off of the graphics from games like _The Binding of Isaac_ and other similar games, while the functionality and gameplay is merely a culmination of many games that we, the developers, have played over the years. The game is meant to spark the competitive spirit in the user, since they only have a limited time to collect treasure all across the map, using the treasure hunting tools provided to unearth said treasure. The user is allowed to select a mode to play (single player or multiplayer), and then their character. After these selections they are dropped onto the map, having the tools necessary to excavate the biome that they are currently in, while also being able to find tools to aid in hunting treasure in other biomes. To create the competitive edge, the player is given 3 minutes to collect as much treasure as they can, either competing with the high scores of previous previous players, or directly with another player during a multiplayer match.
 
-###**TREASURE HUNTERS:** The main aspects of our game can be divided into 2 distinct sections, each containing more components: Graphics/Animations, and Gameplay/Features. 
+### **TREASURE HUNTERS:** The main aspects of our game can be divided into 2 distinct sections, each containing more components: Graphics/Animations, and Gameplay/Features. 
 **GRAPHICS/ANIMATIONS:** As previously stated, the graphics were inspired mostly by the game _The Binding of Isaac_ but the animations were created in house and were used to show things like walking, mining, chopping, and breaking ice. 
 ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/TH2.png)
 _Figure 2 - Start of the Game_
@@ -18,11 +18,19 @@ The player is then placed onto the map, with an inventory that contains a shovel
 Multiplayer functionality is a large part of our game. Someone can choose to host a game, allowing another player to join if they know the host's IP address. The players can then choose characters and compete against one another during the 3 minute time limit, having all of the same gameplay features that the single player game does. 
 At the end of either mode, when the timer strikes 0:00, the player is prompted with their score, and then text stating whether they beat a high score, or in the event of multiplayer, if they won or lost the game.
 
-###**Areas of Technical Growth:**
+### **Areas of Technical Growth:**
 
-_Anthony_ - I believe that I have become much more confident and competent when writing code in Python. Not only that, but I think that I am more comfortable using repositories and team communication channels, such as Slack, as well. An important point for me was to see what it takes to make a game, and this project has shown that it takes a lot of work, and a lot of help from passionate coders and gamers, to make something like this possible.
+**Caitlin** - 
 
-###**Reflection on Ethical Principles:** 
+**Anthony** - I believe that I have become much more confident and competent when writing code in Python. Not only that, but I think that I am more comfortable using repositories and team communication channels, such as Slack, as well. An important point for me was to see what it takes to make a game, and this project has shown that it takes a lot of work, and a lot of help from passionate coders and gamers, to make something like this possible.
+
+**Matt** - 
+
+**Josh** - 
+
+
+
+### **Reflection on Ethical Principles:** 
 
 **1.01. Accept full responsibility for their own work.** This principle relates to the team as a whole, and internally, each member of the team has accepted full responsibility for their work, and after unveiling our game to the world, we will be accepting full responsibility for the game we have created.
 
@@ -36,4 +44,4 @@ _Anthony_ - I believe that I have become much more confident and competent when 
 
 **7.05. Give a fair hearing to the opinions, concerns, or complaints of a colleague.** This could almost be grouped with the previous principle, although it can be taken a step further. Our classmates and professor would provide us with insight into how we could make our game better, or more efficient. The team did a great job of fielding these points and trying out the insights that were valuable to making our game better.
 
-###**Teamwork Reflection:** Throughout the development of this game, it became more clear that working on a project like this, is best suited for a team. Not only because of multiple features being able to be implemented simultaneously and in congruence with one another, but also due to the different strengths of team members. It is encouraging to work with other colleagues that can help you when you have reached a block in the road, whether in terms of skill or just pure exhaustion of options. On projects that are ambitious, like this one, it is important to surround have a team of peers that are dedicated and passionate on creating something that in the end, each of them will be proud of. 
+### **Teamwork Reflection:** Throughout the development of this game, it became more clear that working on a project like this, is best suited for a team. Not only because of multiple features being able to be implemented simultaneously and in congruence with one another, but also due to the different strengths of team members. It is encouraging to work with other colleagues that can help you when you have reached a block in the road, whether in terms of skill or just pure exhaustion of options. On projects that are ambitious, like this one, it is important to surround have a team of peers that are dedicated and passionate on creating something that in the end, each of them will be proud of. 
