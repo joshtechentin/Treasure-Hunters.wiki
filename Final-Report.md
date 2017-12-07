@@ -17,3 +17,17 @@ The player is then placed onto the map, with an inventory that contains a shovel
 
 Multiplayer functionality is a large part of our game. Someone can choose to host a game, allowing another player to join if they know the host's IP address. The players can then choose characters and compete against one another during the 3 minute time limit, having all of the same gameplay features that the single player game does. 
 At the end of either mode, when the timer strikes 0:00, the player is prompted with their score, and then text stating whether they beat a high score, or in the event of multiplayer, if they won or lost the game.
+
+**Reflection on Ethical Principles:** 
+
+**1.01. Accept full responsibility for their own work.** This principle relates to the team as a whole, and internally, each member of the team has accepted full responsibility for their work, and after unveiling our game to the world, we will be accepting full responsibility for the game we have created.
+
+**2.01. Provide service in their areas of competence, being honest and forthright about any limitations of their experience and education.** This was another principle that was kept to when developing our game. When limitations were found by a team member, the other team members would gladly help out in providing more information and time in order to get past the limitations. 
+
+**3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.** This principle worked out well for our team, since the goals that we made from the beginning were attainable and they were in fact, achieved. 
+
+**3.07. Strive to fully understand the specifications for software on which they work.** Between using Slack, GitHub, and the different IDE's or Shells we used for our code, the team adhered to the rule of understanding how to use the software first, before actually using it.
+
+**7.02. Assist colleagues in professional development.** This was also an area that was importantly adhered to throughout development. Whether it be for presenting, or maintaining readable code, each member of the team was able to make and also listen to constructive criticisms, aiding in their development.
+
+**7.05. Give a fair hearing to the opinions, concerns, or complaints of a colleague.** This could almost be grouped with the previous principle, although it can be taken a step further. Our classmates and professor would provide us with insight into how we could make our game better, or more efficient. The team did a great job of fielding these points and trying out the insights that were valuable to making our game better.
