@@ -66,7 +66,7 @@ Spent an hour with the team, discussing how to fix the networking bugs with Prof
 
 # _**Meeting 11 - Setting the Stage** (3 hours)_
 
-Talked with team about preparing for Sprint 2, tried implementing the inventory/timer, and tried fixing minor collision detection bug
+Talked with team about preparing for Sprint 2, tried implementing the inventory/timer, and tried fixing minor collision detection bug.
 
 ## _**Uncharted Territory** (4 hours)_
 
@@ -84,4 +84,8 @@ Fixed a couple of bugs.
 
 Added a couple finishing sprites to make the game just a bit better.
 
-### _**Net Total: 36.5 Hours**_
+# _**Meeting 12 - Setting the Stage** (0.5 hour)_
+
+Met with team to record video and talk about final presentation stuff.
+
+### _**Net Total: 37.0 Hours**_
