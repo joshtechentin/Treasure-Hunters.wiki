@@ -9,6 +9,7 @@ The Treasure Hunters game is an attempt to pay homage to the arcade games of old
 
 ### TREASURE HUNTERS: 
 The main aspects of our game can be divided into 2 distinct sections, each containing more components: Graphics/Animations, and Gameplay/Features. 
+
 **GRAPHICS/ANIMATIONS:** As previously stated, the graphics were inspired mostly by the game _The Binding of Isaac_ but the animations were created in house and were used to show things like walking, mining, chopping, and breaking ice. 
 ![](https://raw.githubusercontent.com/joshtechentin/Treasure-Hunters/Feasibility/TH2.png)
 _Figure 2 - Start of the Game_
