@@ -68,4 +68,15 @@ Added my technical strengths and growth areas to the Prospectus. Also proof-read
 
 **11/13/17 (1 hour 30 min):** Caught up on my journal and met with group to discuss the sprint 3 presentation.
 
-**Total: 67 hours and 30 minutes**
+**11/15/17 (1 hour 30 min):** Got the server and client to send ints to each other and went on to work on fixing the multiplayer movement issues.
+
+**11/17/17 (2 hours):** Spent some more time on the multiplayer movement problems. Got it to now send the players' orientation to each other. Also spent a lot of time debugging.
+
+**11/21/17 (1 hour):** Changed it so the games always sends the players' actual location to each other and it seems to handle it well. This has eliminated the lag from before.
+
+**11/27/17 (1 hour):** Met with group to put together poster and to run the final tests to multiplayer to determine if anything should be changed.
+
+**11/29/17 (2 hours):** Proofread and edited the poster to remove typos.
+
+
+**Total: 73 hours**
