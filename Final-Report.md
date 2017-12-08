@@ -27,7 +27,7 @@ At the end of either mode, when the timer strikes 0:00, the player is prompted w
 
 **Anthony** - I believe that I have become much more confident and competent when writing code in Python. Not only that, but I think that I am more comfortable using repositories and team communication channels, such as Slack, as well. An important point for me was to see what it takes to make a game, and this project has shown that it takes a lot of work, and a lot of help from passionate coders and gamers, to make something like this possible.
 
-**Matt** - 
+**Matt** - I feel like this project has helped me become more used to Python on the whole. No class ever made me actually *use* Python, just learn it. I also feel like I actually know how to use GitHub now, which is definitely an improvement on me going in. I've always wanted to make a game, and it was very nice to do so here. It was a lot of work, but it was very rewarding, and I couldn't have asked for a better team to help me do it.
 
 **Josh** - 
 
