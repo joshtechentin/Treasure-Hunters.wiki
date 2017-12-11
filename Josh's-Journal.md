@@ -70,4 +70,16 @@ Git bootcamp screenshot: https://imgur.com/DqSevh3
 
 11/12/2017 (5 hours) Completed implementation of multiplayer functionality for Sprint 3 and helped write the Sprint report.
 
-Total time: 77 hours
+11/13/2017 (2 hours) Fixed a few final things for Sprint 3 and met with group to go over presentation.
+
+11/20/2017 (4 hours) Fixed the timer synchronization issue and started to add music to the game.
+
+11/21/2017 (2 hours) Finished implementing music in the game.
+
+12/1/2017 (5 hours) Added water bridge physics to the game and tried fixing the remaining collision issues. 
+
+12/8/2017 (2 hours) Met with team to go over final report and record video.
+
+12/10/2017 (1 hour) Edited a good portion of the video, and discussed slide design with my teammates.
+
+Total time: 93 hours
