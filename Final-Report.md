@@ -29,7 +29,7 @@ At the end of either mode, when the timer strikes 0:00, the player is prompted w
 
 **Matt** - I feel like this project has helped me become more used to Python on the whole. No class ever made me actually *use* Python, just learn it. I also feel like I actually know how to use GitHub now, which is definitely an improvement on me going in. I've always wanted to make a game, and it was very nice to do so here. It was a lot of work, but it was very rewarding, and I couldn't have asked for a better team to help me do it.
 
-**Josh** - 
+**Josh** - Going into this project, I already had a great knowledge of the Python language as well as the Pygame graphics library, so there wasn't a lot I learned about these. However, I did learn a lot about the socket library used to create the connections between the host and client computers for multiplayer. I also learned more about the pickle library, as that is what we used to save the default settings and high scores in the game. Looking back though, I'd say that leading a programming project and delegating tasks to the team members was the most valuable skill I learned from this project. I've made a few independent Python/Pygame projects before, but this was the first one I did in a team. Being able to effectively divide up the work and make sure we didn't overwrite each other's work, as well as being able to help my teammates when needed were things I didn't have to do in these independent projects, which made them stand out as more important learning experiences than the others.
 
 
 
