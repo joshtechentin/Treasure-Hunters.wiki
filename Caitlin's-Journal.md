@@ -78,5 +78,9 @@ Added my technical strengths and growth areas to the Prospectus. Also proof-read
 
 **11/29/17 (2 hours):** Proofread and edited the poster to remove typos.
 
+**12/8/17 (30 min):** Met with group to discuss the final report and work on the video.
+
+**12/11/17 (1 hour):** Added my reflections to the final report and the powerpoint.
+
 
 **Total: 73 hours**
