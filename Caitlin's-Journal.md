@@ -83,4 +83,4 @@ Added my technical strengths and growth areas to the Prospectus. Also proof-read
 **12/11/17 (1 hour):** Added my reflections to the final report and the powerpoint.
 
 
-**Total: 73 hours**
+**Total: 74 hours and 30 minutes**
