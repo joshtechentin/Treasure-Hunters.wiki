@@ -23,7 +23,7 @@ At the end of either mode, when the timer strikes 0:00, the player is prompted w
 
 ### Areas of Technical Growth:
 
-**Caitlin** - 
+**Caitlin** - This project allowed me to become more proficient with the Python language and the socket library. I started working on this project with little confidence in my ability to make a server and client function and communicate, but now I am significantly more comfortable with working on those things. This project also allowed me to become more familiar with Slack and GitHub. I have also become even more appreciative of project partners and the benefits they can bring. Overall, this project was an eye-opening experience that was very beneficial.
 
 **Anthony** - I believe that I have become much more confident and competent when writing code in Python. Not only that, but I think that I am more comfortable using repositories and team communication channels, such as Slack, as well. An important point for me was to see what it takes to make a game, and this project has shown that it takes a lot of work, and a lot of help from passionate coders and gamers, to make something like this possible.
 
